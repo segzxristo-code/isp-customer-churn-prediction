@@ -1,9 +1,14 @@
 # Predictive Modeling of Customer Churn in Telecommunication Services
-
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/segzxristo-code/isp-customer-churn-prediction/blob/main/notebooks/Internet_Service_Churn.ipynb)
 A comprehensive exploratory data analysis and ensemble machine learning study predicting customer attrition across **72,274** internet service provider (ISP) customer records.
 
 ## Project Overview
 Acquiring new telecommunications customers costs significantly more than retaining existing ones. This repository contains the end-to-end statistical analysis, preprocessing pipeline, classification models, and academic report evaluating churn drivers and predictive performance.
+### Tech Stack & Environment
+* **Development Environments:** Jupyter Notebook & Google Colab
+* **Data Manipulation & Statistics:** Pandas, NumPy, SciPy
+* **Machine Learning:** Scikit-Learn (Logistic Regression, Decision Tree, Random Forest, Gradient Boosting)
+* **Data Visualization:** Matplotlib, Seaborn
 
 ### Key Findings
 * **Dominant Churn Predictor:** Remaining contract duration (`reamining_contract`) is the single strongest determinant of retention, accounting for **56–58%** of predictive feature importance (correlation: `-0.63`).
